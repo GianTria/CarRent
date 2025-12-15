@@ -22,85 +22,85 @@ Partial Class Form1
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
-        Me.Label1 = New System.Windows.Forms.Label()
-        Me.Label2 = New System.Windows.Forms.Label()
-        Me.Label3 = New System.Windows.Forms.Label()
-        Me.Label4 = New System.Windows.Forms.Label()
-        Me.Label5 = New System.Windows.Forms.Label()
-        Me.TextBox1 = New System.Windows.Forms.TextBox()
+        Me.lblID = New System.Windows.Forms.Label()
+        Me.lblCarModel = New System.Windows.Forms.Label()
+        Me.lblRenterName = New System.Windows.Forms.Label()
+        Me.lblStartDate = New System.Windows.Forms.Label()
+        Me.lblEndDate = New System.Windows.Forms.Label()
+        Me.txtId = New System.Windows.Forms.TextBox()
         Me.txtCarModel = New System.Windows.Forms.TextBox()
         Me.txtRenterName = New System.Windows.Forms.TextBox()
         Me.dtpStartDate = New System.Windows.Forms.DateTimePicker()
         Me.dtpEndDate = New System.Windows.Forms.DateTimePicker()
-        Me.btnAdd = New System.Windows.Forms.Button()
+        Me.btnUpdate = New System.Windows.Forms.Button()
         Me.btnDelete = New System.Windows.Forms.Button()
         Me.btnLoad = New System.Windows.Forms.Button()
         Me.dgvRentals = New System.Windows.Forms.DataGridView()
         CType(Me.dgvRentals, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.SuspendLayout()
         '
-        'Label1
+        'lblID
         '
-        Me.Label1.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label1.ForeColor = System.Drawing.SystemColors.ControlText
-        Me.Label1.Location = New System.Drawing.Point(22, 9)
-        Me.Label1.Name = "Label1"
-        Me.Label1.Size = New System.Drawing.Size(121, 40)
-        Me.Label1.TabIndex = 0
-        Me.Label1.Text = "ID:"
-        Me.Label1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter
+        Me.lblID.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblID.ForeColor = System.Drawing.SystemColors.ControlText
+        Me.lblID.Location = New System.Drawing.Point(22, 9)
+        Me.lblID.Name = "lblID"
+        Me.lblID.Size = New System.Drawing.Size(121, 40)
+        Me.lblID.TabIndex = 0
+        Me.lblID.Text = "ID:"
+        Me.lblID.TextAlign = System.Drawing.ContentAlignment.MiddleCenter
         '
-        'Label2
+        'lblCarModel
         '
-        Me.Label2.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label2.ForeColor = System.Drawing.SystemColors.ControlText
-        Me.Label2.Location = New System.Drawing.Point(22, 49)
-        Me.Label2.Name = "Label2"
-        Me.Label2.Size = New System.Drawing.Size(121, 40)
-        Me.Label2.TabIndex = 1
-        Me.Label2.Text = "CAR MODEL:"
-        Me.Label2.TextAlign = System.Drawing.ContentAlignment.MiddleCenter
+        Me.lblCarModel.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblCarModel.ForeColor = System.Drawing.SystemColors.ControlText
+        Me.lblCarModel.Location = New System.Drawing.Point(22, 49)
+        Me.lblCarModel.Name = "lblCarModel"
+        Me.lblCarModel.Size = New System.Drawing.Size(121, 40)
+        Me.lblCarModel.TabIndex = 1
+        Me.lblCarModel.Text = "CAR MODEL:"
+        Me.lblCarModel.TextAlign = System.Drawing.ContentAlignment.MiddleCenter
         '
-        'Label3
+        'lblRenterName
         '
-        Me.Label3.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label3.ForeColor = System.Drawing.SystemColors.ControlText
-        Me.Label3.Location = New System.Drawing.Point(0, 89)
-        Me.Label3.Name = "Label3"
-        Me.Label3.Size = New System.Drawing.Size(143, 40)
-        Me.Label3.TabIndex = 2
-        Me.Label3.Text = "RENTER NAME:"
-        Me.Label3.TextAlign = System.Drawing.ContentAlignment.MiddleCenter
+        Me.lblRenterName.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblRenterName.ForeColor = System.Drawing.SystemColors.ControlText
+        Me.lblRenterName.Location = New System.Drawing.Point(0, 89)
+        Me.lblRenterName.Name = "lblRenterName"
+        Me.lblRenterName.Size = New System.Drawing.Size(143, 40)
+        Me.lblRenterName.TabIndex = 2
+        Me.lblRenterName.Text = "RENTER NAME:"
+        Me.lblRenterName.TextAlign = System.Drawing.ContentAlignment.MiddleCenter
         '
-        'Label4
+        'lblStartDate
         '
-        Me.Label4.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label4.ForeColor = System.Drawing.SystemColors.ControlText
-        Me.Label4.Location = New System.Drawing.Point(22, 129)
-        Me.Label4.Name = "Label4"
-        Me.Label4.Size = New System.Drawing.Size(121, 40)
-        Me.Label4.TabIndex = 3
-        Me.Label4.Text = "START DATE:"
-        Me.Label4.TextAlign = System.Drawing.ContentAlignment.MiddleCenter
+        Me.lblStartDate.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblStartDate.ForeColor = System.Drawing.SystemColors.ControlText
+        Me.lblStartDate.Location = New System.Drawing.Point(22, 129)
+        Me.lblStartDate.Name = "lblStartDate"
+        Me.lblStartDate.Size = New System.Drawing.Size(121, 40)
+        Me.lblStartDate.TabIndex = 3
+        Me.lblStartDate.Text = "START DATE:"
+        Me.lblStartDate.TextAlign = System.Drawing.ContentAlignment.MiddleCenter
         '
-        'Label5
+        'lblEndDate
         '
-        Me.Label5.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label5.ForeColor = System.Drawing.SystemColors.ControlText
-        Me.Label5.Location = New System.Drawing.Point(22, 169)
-        Me.Label5.Name = "Label5"
-        Me.Label5.Size = New System.Drawing.Size(121, 40)
-        Me.Label5.TabIndex = 4
-        Me.Label5.Text = "END DATE:"
-        Me.Label5.TextAlign = System.Drawing.ContentAlignment.MiddleCenter
+        Me.lblEndDate.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblEndDate.ForeColor = System.Drawing.SystemColors.ControlText
+        Me.lblEndDate.Location = New System.Drawing.Point(22, 169)
+        Me.lblEndDate.Name = "lblEndDate"
+        Me.lblEndDate.Size = New System.Drawing.Size(121, 40)
+        Me.lblEndDate.TabIndex = 4
+        Me.lblEndDate.Text = "END DATE:"
+        Me.lblEndDate.TextAlign = System.Drawing.ContentAlignment.MiddleCenter
         '
-        'TextBox1
+        'txtId
         '
-        Me.TextBox1.Location = New System.Drawing.Point(149, 9)
-        Me.TextBox1.Multiline = True
-        Me.TextBox1.Name = "TextBox1"
-        Me.TextBox1.Size = New System.Drawing.Size(201, 34)
-        Me.TextBox1.TabIndex = 5
+        Me.txtId.Location = New System.Drawing.Point(149, 9)
+        Me.txtId.Multiline = True
+        Me.txtId.Name = "txtId"
+        Me.txtId.Size = New System.Drawing.Size(201, 34)
+        Me.txtId.TabIndex = 5
         '
         'txtCarModel
         '
@@ -132,14 +132,14 @@ Partial Class Form1
         Me.dtpEndDate.Size = New System.Drawing.Size(200, 20)
         Me.dtpEndDate.TabIndex = 9
         '
-        'btnAdd
+        'btnUpdate
         '
-        Me.btnAdd.Location = New System.Drawing.Point(63, 212)
-        Me.btnAdd.Name = "btnAdd"
-        Me.btnAdd.Size = New System.Drawing.Size(80, 44)
-        Me.btnAdd.TabIndex = 10
-        Me.btnAdd.Text = "UPDATE"
-        Me.btnAdd.UseVisualStyleBackColor = True
+        Me.btnUpdate.Location = New System.Drawing.Point(63, 212)
+        Me.btnUpdate.Name = "btnUpdate"
+        Me.btnUpdate.Size = New System.Drawing.Size(80, 44)
+        Me.btnUpdate.TabIndex = 10
+        Me.btnUpdate.Text = "UPDATE"
+        Me.btnUpdate.UseVisualStyleBackColor = True
         '
         'btnDelete
         '
@@ -176,17 +176,17 @@ Partial Class Form1
         Me.Controls.Add(Me.dgvRentals)
         Me.Controls.Add(Me.btnLoad)
         Me.Controls.Add(Me.btnDelete)
-        Me.Controls.Add(Me.btnAdd)
+        Me.Controls.Add(Me.btnUpdate)
         Me.Controls.Add(Me.dtpEndDate)
         Me.Controls.Add(Me.dtpStartDate)
         Me.Controls.Add(Me.txtRenterName)
         Me.Controls.Add(Me.txtCarModel)
-        Me.Controls.Add(Me.TextBox1)
-        Me.Controls.Add(Me.Label5)
-        Me.Controls.Add(Me.Label4)
-        Me.Controls.Add(Me.Label3)
-        Me.Controls.Add(Me.Label2)
-        Me.Controls.Add(Me.Label1)
+        Me.Controls.Add(Me.txtId)
+        Me.Controls.Add(Me.lblEndDate)
+        Me.Controls.Add(Me.lblStartDate)
+        Me.Controls.Add(Me.lblRenterName)
+        Me.Controls.Add(Me.lblCarModel)
+        Me.Controls.Add(Me.lblID)
         Me.Name = "Form1"
         Me.Text = "Form1"
         CType(Me.dgvRentals, System.ComponentModel.ISupportInitialize).EndInit()
@@ -195,17 +195,17 @@ Partial Class Form1
 
     End Sub
 
-    Friend WithEvents Label1 As Label
-    Friend WithEvents Label2 As Label
-    Friend WithEvents Label3 As Label
-    Friend WithEvents Label4 As Label
-    Friend WithEvents Label5 As Label
-    Friend WithEvents TextBox1 As TextBox
+    Friend WithEvents lblID As Label
+    Friend WithEvents lblCarModel As Label
+    Friend WithEvents lblRenterName As Label
+    Friend WithEvents lblStartDate As Label
+    Friend WithEvents lblEndDate As Label
+    Friend WithEvents txtId As TextBox
     Friend WithEvents txtCarModel As TextBox
     Friend WithEvents txtRenterName As TextBox
     Friend WithEvents dtpStartDate As DateTimePicker
     Friend WithEvents dtpEndDate As DateTimePicker
-    Friend WithEvents btnAdd As Button
+    Friend WithEvents btnUpdate As Button
     Friend WithEvents btnDelete As Button
     Friend WithEvents btnLoad As Button
     Friend WithEvents dgvRentals As DataGridView
